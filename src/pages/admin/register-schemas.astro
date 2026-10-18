@@ -1,0 +1,39 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import ConnectButton from '../../components/ConnectButton';
+import RegisterSchemas from '../../components/RegisterSchemas';
+---
+
+<Layout title="Emaki — Register EAS Schemas">
+	<header class="site-header">
+		<div class="header-container">
+			<div class="brand-title">
+				<a href="/" style="display: flex; align-items: center; gap: 0.75rem;">
+					<span>EMAKI <span class="brand-kanji">/ 絵巻</span></span>
+				</a>
+				<span class="chamfer-tag mono-label" style="padding: 0.15rem 0.5rem; background: var(--surface-raised); border: 1px solid var(--border); color: var(--text-muted);">
+					Admin // Schema Registry
+				</span>
+			</div>
+
+			<div>
+				<ConnectButton client:only="react" />
+			</div>
+		</div>
+	</header>
+
+	<main style="flex: 1; max-width: 1000px; width: 100%; margin: 0 auto; padding: 3rem 1.5rem;">
+		<RegisterSchemas client:only="react" />
+	</main>
+
+	<footer class="site-footer">
+		<div class="footer-container">
+			<div>
+				EMAKI PASSPORT // AUTHORED BY <span style="color: var(--text-main);">0xSrcAura</span>
+			</div>
+			<div class="mono-label">
+				Base Sepolia (84532) — Testnet only
+			</div>
+		</div>
+	</footer>
+</Layout>

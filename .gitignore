@@ -1,6 +1,7 @@
 # Build output
 dist/
 .astro/
+.prompts
 
 # Dependencies
 node_modules/
