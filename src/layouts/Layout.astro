@@ -1,0 +1,30 @@
+---
+import '../styles/global.css';
+
+interface Props {
+	title?: string;
+	description?: string;
+}
+
+const {
+	title = 'Emaki — Proof-of-Skill Passport',
+	description = "Don't trust my resume, verify it. On-chain EAS attestations on Base Sepolia.",
+} = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<meta name="generator" content={Astro.generator} />
+		<meta name="description" content={description} />
+		<title>{title}</title>
+	</head>
+	<body>
+		<div style="min-height: 100vh; display: flex; flex-direction: column;">
+			<slot />
+		</div>
+	</body>
+</html>
