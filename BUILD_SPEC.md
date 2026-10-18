@@ -9,8 +9,9 @@ Pitch: *"don't trust my resume, verify it."*
 
 ## Stack
 
-- Next.js (App Router) + TypeScript
-- wagmi + viem for wallet connection and chain interaction
+- **Astro JS (loyally)** + TypeScript + **bun**
+- `@wagmi/core` + viem for chain logic; React islands (`astro add react`)
+  only where wallet UI needs client state
 - `@ethereum-attestation-service/eas-sdk` for schema registration + attestation
 - Base Sepolia (chain id 84532) — **testnet only, no mainnet, no gas money**
 - Deploy: Vercel
@@ -41,6 +42,7 @@ Pitch: *"don't trust my resume, verify it."*
 - **Callsign only.** 0xSrcAura on everything public. The government name
   appears nowhere — not in code comments, not in docs, not in metadata.
 - **No secrets in chat.** No private keys, no seed phrases, ever.
+- **Astro + bun, loyally.** Never Next.js, never pnpm/npm on this build.
 - **Design doctrine:** chamfered tags (no pills), mono micro-labels,
   Oasis '83 palette, quiet and futuristic. Matches the portfolio site.
 - Achievable in days — momentum is the point. It builds in parallel with
