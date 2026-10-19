@@ -1,69 +1,48 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import ConnectButton from '../components/ConnectButton';
+import Handscroll from '../components/Handscroll';
 ---
 
 <Layout>
 	<header class="site-header">
 		<div class="header-container">
 			<div class="brand-title">
-				<span>EMAKI <span class="brand-kanji">/ 絵巻</span></span>
+				<a href="/" style="display: flex; align-items: center; gap: 0.75rem;">
+					<span>EMAKI <span class="brand-kanji">/ 絵巻</span></span>
+				</a>
 				<span class="chamfer-tag mono-label" style="padding: 0.15rem 0.5rem; background: var(--surface-raised); border: 1px solid var(--border); color: var(--text-muted);">
-					Base Sepolia (84532)
+					0xSrcAura // Base Sepolia
 				</span>
 			</div>
 
-			<div>
-				<ConnectButton client:load />
+			<div class="header-nav">
+				<a href="/attest" class="chamfer-tag mono-label nav-link">
+					Sign Claims ↗
+				</a>
+				<a href="/admin/register-schemas" class="chamfer-tag mono-label nav-link">
+					Schemas ↗
+				</a>
+				<ConnectButton client:only="react" />
 			</div>
 		</div>
 	</header>
 
-	<main style="flex: 1; max-width: 1200px; width: 100%; margin: 0 auto; padding: 4rem 1.5rem; display: flex; flex-direction: column; justify-content: center;">
-		<div style="max-width: 42rem; display: flex; flex-direction: column; gap: 1.5rem;">
-			<div style="display: flex; align-items: center; gap: 0.75rem;">
-				<span class="chamfer-tag mono-label" style="padding: 0.25rem 0.6rem; background: var(--surface-raised); border: 1px solid rgba(212, 163, 115, 0.4); color: var(--accent);">
-					0xSrcAura
-				</span>
-				<span class="mono-label" style="color: var(--text-muted);">
-					Proof-of-Skill Passport
-				</span>
-			</div>
-
-			<h1 style="font-family: var(--font-mono); font-size: 2.5rem; font-weight: 500; letter-spacing: -0.02em; color: var(--text-main); line-height: 1.2;">
-				Don't trust my resume, <span style="color: var(--accent);">verify it.</span>
-			</h1>
-
-			<p style="font-family: var(--font-mono); font-size: 0.875rem; color: var(--text-muted); line-height: 1.7;">
-				Claims regarding shipped systems, architecture, and engineering stack
-				published as on-chain Ethereum Attestation Service (EAS) records on
-				Base Sepolia testnet. Zero faith required.
-			</p>
-
-			<div style="padding-top: 1rem; display: flex; flex-wrap: wrap; gap: 0.75rem;">
-				<div class="chamfer-tag mono-label" style="padding: 0.5rem 0.75rem; background: var(--surface); border: 1px solid var(--border); color: var(--text-muted);">
-					<span style="color: var(--text-muted); margin-right: 0.5rem;">CHAIN:</span>
-					<span style="color: var(--text-main);">Base Sepolia (84532)</span>
-				</div>
-				<div class="chamfer-tag mono-label" style="padding: 0.5rem 0.75rem; background: var(--surface); border: 1px solid var(--border); color: var(--text-muted);">
-					<span style="color: var(--text-muted); margin-right: 0.5rem;">PROTOCOL:</span>
-					<span style="color: var(--text-main);">Ethereum Attestation Service</span>
-				</div>
-				<div class="chamfer-tag mono-label" style="padding: 0.5rem 0.75rem; background: var(--surface); border: 1px solid var(--border); color: var(--text-muted);">
-					<span style="color: var(--text-muted); margin-right: 0.5rem;">ISSUER:</span>
-					<span style="color: var(--text-main);">0xSrcAura</span>
-				</div>
-			</div>
-		</div>
+	<main style="display: flex; flex: 1; width: 100%; overflow: hidden;">
+		<Handscroll client:only="react" />
 	</main>
 
 	<footer class="site-footer">
 		<div class="footer-container">
 			<div>
 				EMAKI PASSPORT // AUTHORED BY <span style="color: var(--text-main);">0xSrcAura</span>
+				<span style="margin: 0 0.5rem; opacity: 0.4;">|</span>
+				<a href="https://sourceaura.github.io" target="_blank" rel="noopener noreferrer" style="color: var(--teal); text-decoration: underline;">
+					Portfolio (sourceaura.github.io) ↗
+				</a>
 			</div>
 			<div class="mono-label">
-				Testnet only — never mainnet
+				Base Sepolia (84532) — Testnet only
 			</div>
 		</div>
 	</footer>
