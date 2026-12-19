@@ -1,6 +1,6 @@
 # Emaki — 絵巻, the painted handscroll
 
-A **Proof-of-Skill passport dApp**. Claims about 0xSrcAura (projects shipped,
+A **Proof-of-Skill passport dApp**. Claims about SrcAura (projects shipped,
 stack, later bounty reports) are published on-chain as
 [Ethereum Attestation Service](https://attest.org) attestations on
 **Base Sepolia testnet**, verifiable by any employer in one click.
@@ -33,13 +33,13 @@ Pitch: *"don't trust my resume, verify it."*
    issuer address.
 3. One click on "verify" opens the attestation on the EAS explorer
    (base-sepolia.easscan.org) — nothing to take on faith.
-4. Behind a wallet gate: an attestation form so 0xSrcAura can sign new claims
+4. Behind a wallet gate: an attestation form so SrcAura can sign new claims
    himself (his wallet is the issuer).
 
 ## Locked rules
 
 - **Testnet only.** Never ask the user to fund mainnet gas.
-- **Callsign only.** 0xSrcAura on everything public. The government name
+- **Callsign only.** SrcAura on everything public. The government name
   appears nowhere — not in code comments, not in docs, not in metadata.
 - **No secrets in chat.** No private keys, no seed phrases, ever.
 - **Astro + bun, loyally.** Never Next.js, never pnpm/npm on this build.

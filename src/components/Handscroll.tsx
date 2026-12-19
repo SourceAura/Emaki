@@ -75,7 +75,7 @@ export function Handscroll() {
 
               <div className="identity-body">
                 <div className="author-callsign">
-                  <span className="callsign-label">0xSrcAura</span>
+                  <span className="callsign-label">SrcAura</span>
                   <span className="author-role mono-label">Systems & Application Architect</span>
                 </div>
 
@@ -84,16 +84,15 @@ export function Handscroll() {
                     &ldquo;Don&apos;t trust my resume, <span className="accent-text">verify it.</span>&rdquo;
                   </h2>
                   <p className="pitch-subtext">
-                    All engineering claims, production repositories, and core technologies
-                    are committed to the Ethereum Attestation Service on Base Sepolia.
-                    Every entry below links directly to immutable cryptographic proof.
+                    Each claim below carries its signature state. Signed entries link
+                    directly to their proof. Unsigned entries are marked awaiting signature.
                   </p>
                 </div>
 
                 <div className="metadata-grid">
                   <div className="meta-item">
                     <span className="meta-label">ATTESTER</span>
-                    <span className="meta-value">0xSrcAura</span>
+                    <span className="meta-value">SrcAura</span>
                   </div>
                   <div className="meta-item">
                     <span className="meta-label">CHAIN</span>
@@ -191,7 +190,7 @@ export function Handscroll() {
                     <article key={p.repo} className="chamfer-box claim-card">
                       <div className="card-top-row">
                         <h3 className="card-title">{p.repo.split('/').pop()}</h3>
-                        <span className="chamfer-tag mono-label seed-tag">CANONICAL CLAIM</span>
+                        <span className="chamfer-tag mono-label seed-tag">AWAITING SIGNATURE</span>
                       </div>
 
                       <div className="role-stack-line">
@@ -220,7 +219,7 @@ export function Handscroll() {
                           href="/attest"
                           className="chamfer-tag mono-label attest-prompt-button"
                         >
-                          Sign On-Chain ↗
+                          Sign ↗
                         </a>
                       </div>
                     </article>
@@ -288,7 +287,7 @@ export function Handscroll() {
                     <article key={s.skill} className="chamfer-box claim-card">
                       <div className="card-top-row">
                         <h3 className="card-title">{s.skill}</h3>
-                        <span className="chamfer-tag mono-label seed-tag">CANONICAL CLAIM</span>
+                        <span className="chamfer-tag mono-label seed-tag">AWAITING SIGNATURE</span>
                       </div>
 
                       <p className="role-text mono-label">{s.level}</p>
@@ -302,7 +301,7 @@ export function Handscroll() {
                           href="/attest"
                           className="chamfer-tag mono-label attest-prompt-button"
                         >
-                          Sign On-Chain ↗
+                          Sign ↗
                         </a>
                       </div>
                     </article>

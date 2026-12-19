@@ -2,7 +2,7 @@
 
 > "Don't trust my resume, verify it."
 
-Emaki is a Proof-of-Skill passport dApp where claims about 0xSrcAura (shipped projects, engineering stack, architecture, and security reports) are published on-chain as [Ethereum Attestation Service (EAS)](https://attest.org) attestations on **Base Sepolia testnet**, verifiable by any observer in one click.
+Emaki is a Proof-of-Skill passport dApp where claims about SrcAura (shipped projects, engineering stack, architecture, and security reports) are published on-chain as [Ethereum Attestation Service (EAS)](https://attest.org) attestations on **Base Sepolia testnet**, verifiable by any observer in one click.
 
 Presented as a traditional Japanese handscroll (絵巻) that unrolls right to left, Emaki provides cryptographic proof of engineering work directly backed by on-chain records on Base Sepolia.
 
@@ -37,7 +37,7 @@ Presented as a traditional Japanese handscroll (絵巻) that unrolls right to le
 ## Locked Rules
 
 1. **Testnet only.** Base Sepolia (chain ID `84532`) and nothing else. Never request mainnet gas, never write code that defaults to a mainnet chain.
-2. **Callsign only.** Every public surface says `0xSrcAura`. No government name anywhere — not in code, comments, docs, or metadata.
+2. **Callsign only.** Every public surface says `SrcAura`. No government name anywhere — not in code, comments, docs, or metadata.
 3. **No secrets.** Never ask for, print, or commit private keys or seed phrases. Testnet faucet links are fine to mention, not secrets.
 4. **Astro + bun, loyally.** This is the stack doctrine. Never Next.js, never pnpm or npm. `bun` for all installs, scripts, and commands.
 5. **Design doctrine:** Chamfered tags (no pills), mono micro-labels, Oasis '83 palette, quiet and futuristic. Near-black surfaces, restrained amber/sand accents. No purple gradients, no emoji iconography, no stock styling.
@@ -77,7 +77,7 @@ Zero trust required. Anyone can verify an attestation on-chain:
 
 1. **Click "Verify" on any card:** Each claim card in the handscroll displays a truncated Attestation UID (e.g., `0x1234...5678`). Clicking it opens the EASScan record in a new tab:
    `https://base-sepolia.easscan.org/attestation/view/<UID>`
-2. **Inspect Attester Address:** Verify that the attestation issuer address matches `0xSrcAura`.
+2. **Inspect Attester Address:** Verify that the attestation issuer address matches `SrcAura`.
 3. **Inspect Schema & Decoded Data:** Confirm the claim fields (repository URL, live deployment, role, stack, and date) were signed on-chain and not revoked.
 4. **Inspect Transaction Receipt:** Follow the transaction hash directly to [BaseScan Sepolia](https://sepolia.basescan.org) to view the block number, timestamp, and gas fee.
 
@@ -86,7 +86,7 @@ Zero trust required. Anyone can verify an attestation on-chain:
 ## How to Attest a Claim (Author Flow)
 
 1. Open `/attest` in your browser.
-2. Connect your wallet (`0xSrcAura`) on Base Sepolia testnet.
+2. Connect your wallet (`SrcAura`) on Base Sepolia testnet.
 3. Select claim type: `ProjectShipped` or `SkillClaim` (or click a quick preset like `Emaki`, `Euthymia`, or `TypeScript`).
 4. Click **Sign Attestation**. Approve the transaction in your wallet.
 5. The transaction is submitted to the Base Sepolia EAS contract (`0x4200000000000000000000000000000000000021`). Upon receipt confirmation, the attestation UID is returned with a direct EASScan verification link.
@@ -148,4 +148,4 @@ Configure `PUBLIC_WALLETCONNECT_PROJECT_ID` in the Vercel project environment va
 
 ## License
 
-MIT © 2026 0xSrcAura
+MIT © 2026 SrcAura

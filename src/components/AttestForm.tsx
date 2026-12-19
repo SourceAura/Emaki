@@ -42,7 +42,7 @@ export function AttestForm() {
 
   // ProjectShipped Form State
   const [repo, setRepo] = useState('https://github.com/SourceAura/Emaki')
-  const [url, setUrl] = useState('https://emaki.dev')
+  const [url, setUrl] = useState('https://emaki.srcaura.io')
   const [role, setRole] = useState('Author & Architect')
   const [stack, setStack] = useState('Astro, Bun, TypeScript, EAS, Base Sepolia')
   const [date, setDate] = useState('2026-10-18')
@@ -132,7 +132,7 @@ export function AttestForm() {
             WALLET GATE // AUTH REQUIRED
           </span>
           <p className="mono-label" style={{ color: 'var(--text-muted)', maxWidth: '28rem' }}>
-            Connect your author wallet (0xSrcAura) on Base Sepolia to sign and broadcast new attestations to the scroll.
+            Connect your author wallet (SrcAura) on Base Sepolia to sign and broadcast new attestations to the scroll.
           </p>
         </div>
       ) : (

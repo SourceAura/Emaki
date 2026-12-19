@@ -25,7 +25,7 @@ export const SCHEMAS: Record<string, SchemaDefinition> = {
     schemaString: PROJECT_SHIPPED_SCHEMA_STRING,
     uid: PROJECT_SHIPPED_SCHEMA,
     revocable: true,
-    description: 'Projects shipped by 0xSrcAura: repository, live URL, role, technology stack, completion date.',
+    description: 'Projects shipped by SrcAura: repository, live URL, role, technology stack, completion date.',
   },
   SkillClaim: {
     name: 'SkillClaim',
